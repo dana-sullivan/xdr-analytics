@@ -1,0 +1,14 @@
+# dbt
+target/
+dbt_packages/
+logs/
+
+# local environments and credentials
+.venv/
+venv/
+.env
+profiles.yml
+
+# python bytecode from a local dbt install
+__pycache__/
+*.py[cod]
